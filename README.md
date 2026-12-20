@@ -37,4 +37,4 @@ Aplikasi web berbasis **Streamlit** untuk menganalisis tingkat karat pada citra 
 ## Catatan
 
 * Pastikan file `model_knn_final.pkl` berada satu folder dengan `app.py` agar fitur prediksi tingkat karat aktif. Jika belum tersedia, aplikasi tetap menampilkan hasil segmentasi dan ekstraksi fitur.
-* Dikembangkan oleh **Kelompok 1** — Program Studi Teknik Informatika, Universitas Muhammadiyah Magelang (2026).
+* Dikembangkan oleh **Kelompok 1** - Program Studi Teknik Informatika, Universitas Muhammadiyah Magelang (2026).
