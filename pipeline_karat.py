@@ -1,4 +1,4 @@
-"""Pipeline analisis korosi paku (HSV + GLCM).
+"""Pipeline analisis karat paku (HSV + GLCM).
 
 Logika identik dengan notebook Kelompok 01 (BAGIAN 2 dan 3):
 resize -> grayscale -> Gaussian Blur -> background correction (CLOSE elips 101)

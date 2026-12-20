@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from pipeline_korosi import ekstrak_fitur_glcm, pra_proses_dan_roi
+from pipeline_karat import ekstrak_fitur_glcm, pra_proses_dan_roi
 
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "model_knn_final.pkl")
 
@@ -25,11 +25,11 @@ FITUR_MODEL = [
     "Homogeneity",
 ]
 
-st.set_page_config(page_title="Analisis Korosi Paku (GLCM)", layout="wide")
-st.title("Analisis Tingkat Korosi Paku Besi (GLCM)")
+st.set_page_config(page_title="Analisis Karat Paku (GLCM)", layout="wide")
+st.title("Analisis Tingkat Karat Paku Besi (GLCM)")
 st.write(
     "Unggah foto permukaan paku untuk melihat hasil preprocessing, ROI, "
-    "fitur warna HSV dan tekstur GLCM, serta prediksi tingkat korosi."
+    "fitur warna HSV dan tekstur GLCM, serta prediksi tingkat karat."
 )
 
 
@@ -102,7 +102,7 @@ if uploaded_file is not None:
     else:
         X_input = pd.DataFrame([fitur])[FITUR_MODEL]
         prediksi = str(model_knn.predict(X_input)[0])
-        st.success(f"Prediksi Tingkat Korosi ({config_key}): **{prediksi}**")
+        st.success(f"Prediksi Tingkat Karat ({config_key}): **{prediksi}**")
         if config_key != KONFIGURASI_MODEL:
             st.warning(
                 f"Model dilatih dengan fitur {KONFIGURASI_MODEL}, sedangkan konfigurasi "
